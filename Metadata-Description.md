@@ -10,8 +10,10 @@
 | 6 | keywords | An Array of string keywords to assist users searching for the package in catalogs. | [example, template, test] |
 | 7 | publication date | Date of publishing. Date Format is ISO 8601 (YYYY-MM-DD) | 2019-02-06 |
 | 8 | context | Object. Contains name-value-pairs that describe the general setting, evironment or project leading to the creation or maintenance of this dataset. ||
-| 8.1 | homepage | URL of Project | https://example.com | 
-| 8.2 | documentation | URL of a documentation | https://example.com | 
-| 8.3 | source_code | URL of Project | https://example.com | 
-| 8.4 | contact | URL of Project | https://example.com | 
-| 8.5 | grant_no | URL of Project | https://example.com | 
+| 8.1 | homepage | URL of Project | https://openenergy-platform.org/ | 
+| 8.2 | documentation | URL of the projects source code | https://github.com/OpenEnergyPlatform/examples/wiki/Metadata-Description | 
+| 8.3 | source_code | URL of Project | https://github.com/OpenEnergyPlatform | 
+| 8.4 | contact | Reference to the creator or maintainer of the data set | contact@example.com | 
+| 8.5 | grant_no | In a publicly funded Project: the identifying grant number | 01AB2345 | 
+| 9 | spatial | Object. Contains name-value-pairs describing the spatial context of the contained data. | |
+| 9.1 | location | In the case of data where the location can be described as a point. May come as coordinates, URI or addresses with street, house number and zip code | 52.433509, 13.535855 |
