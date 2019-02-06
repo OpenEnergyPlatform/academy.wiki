@@ -24,9 +24,16 @@
 | 10.2 | start | The beginning point in time of a time series. |  2019-02-06T10:12:04+00:00 |
 | 10.3 | end | The end point in time of a time series. | 2019-02-07T10:12:04+00:00 |
 | 10.4 | resolution | The time span between individual points of information in a time series. | 30 s |
-| 11 | sources | Array of Objects. Each object has all name-value-pairs ||
+| 11 | sources | List of Objects. Each object has all name-value-pairs ||
 | 11.1 | title | Human readable title of the source, e.g. document title or organisation name | IPCC Fifth Assessment Report |
-| 11.2 | description | Free text description of the data set. | Scientific limate change report by the UN |
+| 11.2 | description | Free text description of the data set. | Scientific climate change report by the UN |
 | 11.3 | path | URL to original source | https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_full.pdf |
-| 11.4 | license | Complete name and license id in brackets. Standard: SPDX License List |  Creative Commons Zero v1.0 Universal (CC0-1.0) |
+| 11.4 | license | License  of the source. Complete name and license id in brackets. Standard: SPDX License List |  Creative Commons Zero v1.0 Universal (CC0-1.0) |
 | 11.5 | copyright | Organisation, institution or individual who holds copyright of the source | Intergovernmental Panel on Climate Change 2014 |
+| 12 | licenses | The license(s) under which the described package is provided. List of Objects. Each object has all name-value-pairs  |  |
+| 12.1 | name | SPDX identifier | ODbL-1.0 |
+| 12.2 | title | Official (human readable) title | Open Data Commons Open Database License 1.0 |
+| 12.3 | path | A url-or-path string, that is a fully qualified HTTP address, or a relative POSIX path (see the url-or-path definition in Data Resource for details). |  |
+| 12.4 | instruction | short description of rights and restrictions |  You are free to share and change, but you must attribute, and share derivations under the same license. |
+| 12.5 | attribution | copyrightholder of the produced data set | © Reiner Lemoine Institut |
+
