@@ -40,5 +40,21 @@
 | 13.1 | title | Name/title of the contributor (name for a person, name or title for an organization) | Jon Doe |
 | 13.2 | email | E-mail address of the contributor | contact@example.com |
 | 13.3 | date | Date of the contribution. If the contribution took more than a day, use the date of the final contribiution. Date Format is ISO 8601. | 2016-06-16 |
-| 13.4 ||||
-| 13.5 ||||
+| 13.4 | object | Target of contribution. Which part of the package was supplied/changed | Metadata |
+| 13.5 | comment | Free text comment on what's been done | Fixed a typo in the title |
+| 14 | resources | The Data Resource format describes a data resource such as an individual file or table. |  |
+14.1 | profile | A string identifying the profile of this descriptor as per the profiles specification. This information is retained in order to comply with the "Tabular Data Package" standard. If at all in doubt the value should read "tabular-data-resource". | tabular-data-resource |
+14.2 | name | A resource MUST contain a name unique to amongst all resources in this data package. To comply with the data package standard it must consist of only lowercase alphanumeric character plus ".", "-" and "_". In a database this will be the name of the table within its containing schema. It would be usual for the name to correspond to the file name (minus the file-extension) of the data file the resource describes.  | model_draft.oep_metadata_table_example_v14 |
+14.3 ||||
+14.4 ||||
+14.5 ||||
+14.6 ||||
+14.6.1 ||||
+14.6.1.1 ||||
+14.6.1.2 ||||
+14.6.1.3
+14.6.1.4
+14.6.2
+14.7
+14.7.1
+14.7.2
