@@ -17,3 +17,5 @@
 | 8.5 | grant_no | In a publicly funded Project: the identifying grant number | 01AB2345 | 
 | 9 | spatial | Object. Contains name-value-pairs describing the spatial context of the contained data. | |
 | 9.1 | location | In the case of data where the location can be described as a point. May come as coordinates, URI or addresses with street, house number and zip code | 52.433509, 13.535855 |
+| 9.2 | extent | Covered area. May be the name of a region, or the geometry of a bounding box. | Europe |
+| 9.3 | resolution | Pixel size in case of a regular raster image. Reference to administrative level or other spatial division that is present as the smallest spatially distinguished unit size. | 30 m |
