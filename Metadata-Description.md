@@ -19,8 +19,14 @@
 | 9.1 | location | In the case of data where the location can be described as a point. May come as coordinates, URI or addresses with street, house number and zip code | 52.433509, 13.535855 |
 | 9.2 | extent | Covered area. May be the name of a region, or the geometry of a bounding box. | Europe |
 | 9.3 | resolution | Pixel size in case of a regular raster image. Reference to administrative level or other spatial division that is present as the smallest spatially distinguished unit size. | 30 m |
-| 10 | temporal | Object. Time period covered in the data |  |
-| 10.1 | referenceDate | Base year.  |  2016-01-01 |
-| 10.2 | start | | |
-| 10.3 | end | | |
-| 10.4 | resolution | | |
+| 10 | temporal | Object. Time period covered in the data. Temporal information should either contain a "referenceDate" or the three keys describing a time series; in rare cases both. Use "none" for the ones that don't apply. |  |
+| 10.1 | referenceDate | Base year, month or day. Point in time for which the data is meant to be accurate. A census will generally have a reference year. A satellite image will have a reference date. Date Format is ISO 8601. |  2016-01-01 |
+| 10.2 | start | The beginning point in time of a time series. |  2019-02-06T10:12:04+00:00 |
+| 10.3 | end | The end point in time of a time series. | 2019-02-07T10:12:04+00:00 |
+| 10.4 | resolution | The time span between individual points of information in a time series. | 30 s |
+| 11 | sources | Array of Objects. Each object has all name-value-pairs ||
+| 11.1 | title | Human readable title of the source, e.g. document title or organisation name | IPCC Fifth Assessment Report |
+| 11.2 | description | Free text description of the data set. | Scientific limate change report by the UN |
+| 11.3 | path | URL to original source | https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_full.pdf |
+| 11.4 | license | Complete name and license id in brackets. Standard: SPDX License List |  Creative Commons Zero v1.0 Universal (CC0-1.0) |
+| 11.5 | copyright | Organisation, institution or individual who holds copyright of the source | Intergovernmental Panel on Climate Change 2014 |
