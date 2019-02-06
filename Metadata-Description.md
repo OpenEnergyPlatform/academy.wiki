@@ -11,3 +11,7 @@
 | 7 | publication date | Date of publishing. Date Format is ISO 8601 (YYYY-MM-DD) | 2019-02-06 |
 | 8 | context | Object. Contains name-value-pairs that describe the general setting, evironment or project leading to the creation or maintenance of this dataset. ||
 | 8.1 | homepage | URL of Project | https://example.com | 
+| 8.2 | documentation | URL of a documentation | https://example.com | 
+| 8.3 | source_code | URL of Project | https://example.com | 
+| 8.4 | contact | URL of Project | https://example.com | 
+| 8.5 | grant_no | URL of Project | https://example.com | 
