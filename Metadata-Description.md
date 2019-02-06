@@ -36,4 +36,9 @@
 | 12.3 | path | A url-or-path string, that is a fully qualified HTTP address, or a relative POSIX path (see the url-or-path definition in Data Resource for details). |  |
 | 12.4 | instruction | short description of rights and restrictions |  You are free to share and change, but you must attribute, and share derivations under the same license. |
 | 12.5 | attribution | copyrightholder of the produced data set | © Reiner Lemoine Institut |
-
+| 13 | contributors | The people or organizations who contributed to this Data Package. This has to be a list. Each object refers to one contributor. Every contributor must have a title and property. A path, email, role and organization properties are extra. |  |
+| 13.1 | title | Name/title of the contributor (name for a person, name or title for an organization) | Jon Doe |
+| 13.2 | email | E-mail address of the contributor | contact@example.com |
+| 13.3 | date | Date of the contribution. If the contribution took more than a day, use the date of the final contribiution. Date Format is ISO 8601. | 2016-06-16 |
+| 13.4 ||||
+| 13.5 ||||
