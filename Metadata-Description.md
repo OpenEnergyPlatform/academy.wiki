@@ -1,5 +1,8 @@
 # Table with all Metadata keys and a short description
 
+|Attribute name |Attribute DCAT-AP name |Source| Status |Comment |
+|---|---|---|---|---|
+
 | Key | Description | Example |
 | name | File name or database table name | oep_metadata_table_example_v14 |
 | title | Human readable title | Metadata Example Table |
