@@ -14,13 +14,13 @@
 | 8.2 | documentation | URL of the projects source code | https://github.com/OpenEnergyPlatform/examples/wiki/Metadata-Description | 
 | 8.3 | sourceCode | URL of Project | https://github.com/OpenEnergyPlatform | 
 | 8.4 | contact | Reference to the creator or maintainer of the data set | contact@example.com | 
-| 8.5 | grant_no | In a publicly funded Project: the identifying grant number | 01AB2345 | 
+| 8.5 | grantNo | In a publicly funded Project: the identifying grant number | 01AB2345 | 
 | 9 | spatial | Object. Contains name-value-pairs describing the spatial context of the contained data. | |
 | 9.1 | location | In the case of data where the location can be described as a point. May come as coordinates, URI or addresses with street, house number and zip code | 52.433509, 13.535855 |
 | 9.2 | extent | Covered area. May be the name of a region, or the geometry of a bounding box. | Europe |
 | 9.3 | resolution | Pixel size in case of a regular raster image. Reference to administrative level or other spatial division that is present as the smallest spatially distinguished unit size. | 30 m |
-| 10 | temporal | Object. Time period covered in the data ||
-| 10.1 | referenceDate ||  |
+| 10 | temporal | Object. Time period covered in the data |  |
+| 10.1 | referenceDate | Base year.  |  2016-01-01 |
 | 10.2 | start | | |
 | 10.3 | end | | |
 | 10.4 | resolution | | |
