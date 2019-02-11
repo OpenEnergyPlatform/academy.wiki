@@ -1,3 +1,6 @@
+You can have a look at an empty template (https://github.com/OpenEnergyPlatform/examples/blob/master/metadata/oep_metadata_template.json) and a filled out example (https://github.com/OpenEnergyPlatform/examples/blob/master/metadata/oep_metadata_example.sql) of the metadata string.
+
+
 # Table with all Metadata keys and a short description
 
 |#|Key |Description |Example |
