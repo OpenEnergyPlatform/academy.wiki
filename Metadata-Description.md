@@ -36,7 +36,7 @@
 | 12.3 | path | A url-or-path string, that is a fully qualified HTTP address, or a relative POSIX path (see the url-or-path definition in Data Resource for details). |  |
 | 12.4 | instruction | short description of rights and restrictions |  You are free to share and change, but you must attribute, and share derivations under the same license. |
 | 12.5 | attribution | copyrightholder of the produced data set | © Reiner Lemoine Institut |
-| 13 | contributors | The people or organizations who contributed to this Data Package. This has to be a list. Each object refers to one contributor. Every contributor must have a title and property. A path, email, role and organization properties are extra. |  |
+| 13 | contributors | The people or organizations who contributed to this Data Package. This has to be a list. Each object refers to one contributor. Every contributor must have a title and property. A path, email, role and organization properties are optional extras. |  |
 | 13.1 | title | Name/title of the contributor (name for a person, name or title for an organization) | Jon Doe |
 | 13.2 | email | E-mail address of the contributor | contact@example.com |
 | 13.3 | date | Date of the contribution. If the contribution took more than a day, use the date of the final contribiution. Date Format is ISO 8601. | 2016-06-16 |
@@ -44,13 +44,13 @@
 | 13.5 | comment | Free text comment on what's been done | Fixed a typo in the title |
 | 14 | resources | The Data Resource format describes a data resource such as an individual file or table. |  |
 14.1 | profile | A string identifying the profile of this descriptor as per the profiles specification. This information is retained in order to comply with the "Tabular Data Package" standard. If at all in doubt the value should read "tabular-data-resource". | tabular-data-resource |
-14.2 | name | A resource MUST contain a name unique to amongst all resources in this data package. To comply with the data package standard it must consist of only lowercase alphanumeric character plus ".", "-" and "_". In a database this will be the name of the table within its containing schema. It would be usual for the name to correspond to the file name (minus the file-extension) of the data file the resource describes.  | sandbox.example_table |
-14.3 ||||
-14.4 ||||
-14.5 ||||
-14.6 ||||
-14.6.1 ||||
-14.6.1.1 ||||
+14.2 | name | A resource MUST contain a name unique to amongst all resources in this data package. To comply with the data package standard it must consist of only lowercase alphanumeric character plus ".", "-" and "_". It may not start with a number. In a database this will be the name of the table within its containing schema. It would be usual for the name to correspond to the file name (minus the file-extension) of the data file the resource describes.  | sandbox.example_table |
+14.3 | path | A url-or-path string, that should be a permanent http(s) address or other path directly linking to the resource. | https://openenergy-platform.org/dataedit/view/openstreetmap/osm_deu_roads |
+14.4 | format | When you're uploading your data to the OEDB the format will always be 'PostgreSQL'. 'csv', 'xls', 'json' etc. are common file extensions in other contexts | PostgreSQL |
+14.5 | encoding | Specifies the character encoding of the resource's data file. The values should be one of the "Preferred MIME Names" for a character encoding registered with IANA. If no value for this key is specified then the default is UTF-8. | UTF-8 |
+14.6 | schema | Object containing fields and primary key. Describes the structure of the present data. |  |
+14.6.1 | fields | List of objects. Every object describes a column and provides name, description, type and unitt. ||
+14.6.1.1 | name |  ||
 14.6.1.2 ||||
 14.6.1.3
 14.6.1.4
