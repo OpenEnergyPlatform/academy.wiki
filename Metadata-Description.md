@@ -43,18 +43,18 @@
 | 13.4 | object | Target of contribution. Which part of the package was supplied/changed | Metadata |
 | 13.5 | comment | Free text comment on what's been done | Fixed a typo in the title |
 | 14 | resources | The Data Resource format describes a data resource such as an individual file or table. |  |
-14.1 | profile | A string identifying the profile of this descriptor as per the profiles specification. This information is retained in order to comply with the "Tabular Data Package" standard. If at all in doubt the value should read "tabular-data-resource". | tabular-data-resource |
-14.2 | name | A resource MUST contain a name unique to amongst all resources in this data package. To comply with the data package standard it must consist of only lowercase alphanumeric character plus ".", "-" and "_". It may not start with a number. In a database this will be the name of the table within its containing schema. It would be usual for the name to correspond to the file name (minus the file-extension) of the data file the resource describes.  | sandbox.example_table |
-14.3 | path | A url-or-path string, that should be a permanent http(s) address or other path directly linking to the resource. | https://openenergy-platform.org/dataedit/view/openstreetmap/osm_deu_roads |
-14.4 | format | When you're uploading your data to the OEDB the format will always be 'PostgreSQL'. 'csv', 'xls', 'json' etc. are common file extensions in other contexts | PostgreSQL |
+| 14.1 | profile | A string identifying the profile of this descriptor as per the profiles specification. This information is retained in order to comply with the "Tabular Data Package" standard. If at all in doubt the value should read "tabular-data-resource". | tabular-data-resource |
+| 14.2 | name | A resource MUST contain a name unique to amongst all resources in this data package. To comply with the data package standard it must consist of only lowercase alphanumeric character plus ".", "-" and "_". It may not start with a number. In a database this will be the name of the table within its containing schema. It would be usual for the name to correspond to the file name (minus the file-extension) of the data file the resource describes.  | sandbox.example_table |
+| 14.3 | path | A url-or-path string, that should be a permanent http(s) address or other path directly linking to the resource. | https://openenergy-platform.org/dataedit/view/openstreetmap/osm_deu_roads |
+| 14.4 | format | 'csv', 'xls', 'json' etc. would be expected to be the standard file extension for this type of resource. When you upload your data to the OEDB, in the shown metadata string, the format will be changed accordingly to 'PostgreSQL', since the data there are stored in a data base. | csv |
 14.5 | encoding | Specifies the character encoding of the resource's data file. The values should be one of the "Preferred MIME Names" for a character encoding registered with IANA. If no value for this key is specified then the default is UTF-8. | UTF-8 |
-14.6 | schema | Object containing fields and primary key. Describes the structure of the present data. |  |
-14.6.1 | fields | List of objects. Every object describes a column and provides name, description, type and unitt. ||
-14.6.1.1 | name |  ||
-14.6.1.2 ||||
-14.6.1.3
-14.6.1.4
-14.6.2
-14.7
-14.7.1
-14.7.2
+| 14.6 | schema | Object containing fields and primary key. Describes the structure of the present data. |  |
+| 14.6.1 | fields | List of objects. Every object describes a column and provides name, description, type and unit. ||
+| 14.6.1.1 | name | Name string unique within its scope. | year |
+| 14.6.1.2 | description | Free-text describing the field. | Reference year for which the data were collected. |
+| 14.6.1.3 | type | Data type of the field. | integer |
+| 14.6.1.4 | unit | Unit, preferably SI-Unit, that values in this field are mapped to. If 'unit' doesn't apply to a field, use 'none' | MW |
+| 14.6.2 | primaryKey | A primary key is a field or set of fields that uniquely identifies each row in the table. | id |
+| 14.7 | dialect | Object. A CSV Dialect defines a simple format to describe the various dialects of CSV files in a language agnostic manner. In case of a database, the values in the containing fields are "none". ||
+| 14.7.1 | delimiter | Specifies the character sequence which should separate fields (aka columns). Common characters are "," (comma), "." (point) and "\t" (tab). | , |
+| 14.7.2 | decimalSeparator | Symbol used to separate the integer part from the fractional part of a number written in decimal form. Depending on language and region this symbol can be "." or ",". | . |
