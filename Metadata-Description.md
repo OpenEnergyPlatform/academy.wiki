@@ -55,7 +55,7 @@ You can have a look at an empty [template](https://github.com/OpenEnergyPlatform
 | 14.6.1 | fields | List of objects. Every object describes a column and provides name, description, type and unit. ||
 | 14.6.1.1 | name | Name string unique within its scope. | year |
 | 14.6.1.2 | description | Free-text describing the field. | Reference year for which the data were collected. |
-| 14.6.1.3 | type | Data type of the field. | integer |
+| 14.6.1.3 | type | Data type of the field. In case of a geom-column in a database, also indicate the shape and  CRS. | geometry(Point, 4326) |
 | 14.6.1.4 | unit | Unit, preferably SI-Unit, that values in this field are mapped to. If 'unit' doesn't apply to a field, use 'none' | MW |
 | 14.6.2 | primaryKey | A primary key is a field or set of fields that uniquely identifies each row in the table. | id |
 | 14.7 | dialect | Object. A CSV Dialect defines a simple format to describe the various dialects of CSV files in a language agnostic manner. In case of a database, the values in the containing fields are "none". ||
