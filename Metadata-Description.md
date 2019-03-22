@@ -58,6 +58,11 @@ This pages describes the OEP Metadata version 1.4. You can have a look at an emp
 | 14.6.1.3 | type | Data type of the field. In case of a geom-column in a database, also indicate the shape and  CRS. | geometry(Point, 4326) |
 | 14.6.1.4 | unit | Unit, preferably SI-Unit, that values in this field are mapped to. If 'unit' doesn't apply to a field, use 'none' | MW |
 | 14.6.2 | primaryKey | A primary key is a field or set of fields that uniquely identifies each row in the table. | id |
+| 14.6.3 | foreignKeys | A foreign key is a field that refers to a column in another table. | |
+| 14.6.3.1 | fields | The column in the table that is constrainted by the foreign key. | version |
+| 14.6.3.2 | reference | The reference to the foreign table. | |
+| 14.6.3.2.1 | ressource | The foreign ressource (table) | schema.table |
+| 14.6.3.2.2 | fields | The foreign ressource column | version |
 | 14.7 | dialect | Object. A CSV Dialect defines a simple format to describe the various dialects of CSV files in a language agnostic manner. In case of a database, the values in the containing fields are "none". ||
 | 14.7.1 | delimiter | Specifies the character sequence which should separate fields (aka columns). Common characters are "," (comma), "." (point) and "\t" (tab). | , |
 | 14.7.2 | decimalSeparator | Symbol used to separate the integer part from the fractional part of a number written in decimal form. Depending on language and region this symbol can be "." or ",". | . |
