@@ -27,7 +27,7 @@ This pages describes the OEP Metadata version 1.4. You can have a look at an emp
 | 10.2 | start | The beginning point in time of a time series. |  2019-02-06T10:12:04+00:00 |
 | 10.3 | end | The end point in time of a time series. | 2019-02-07T10:12:04+00:00 |
 | 10.4 | resolution | The time span between individual points of information in a time series. | 30 s |
-| 10.5 | timestamp | Indicator whether stamps in a time series are left, right or middle. "none" if there is no time series. | 30 s |
+| 10.5 | timestamp | Indicator whether stamps in a time series are left, right or middle. "none" if there is no time series. | "left" |
 | 11 | sources | List of Objects. Each object has all name-value-pairs ||
 | 11.1 | title | Human readable title of the source, e.g. document title or organisation name | IPCC Fifth Assessment Report |
 | 11.2 | description | Free text description of the data set. | Scientific climate change report by the UN |
