@@ -25,12 +25,14 @@ This pages describes the OEP Metadata version 1.4.0 You can have a look at an em
 | 9.1 | location | In the case of data where the location can be described as a point. May come as coordinates, URI or addresses with street, house number and zip code | 52.433509, 13.535855 |
 | 9.2 | extent | Covered area. May be the name of a region, or the geometry of a bounding box. | Europe |
 | 9.3 | resolution | Pixel size in case of a regular raster image. Reference to administrative level or other spatial division that is present as the smallest spatially distinguished unit size. | 30 m |
-| 10 | temporal | Object. Time period covered in the data. Temporal information should either contain a "referenceDate" or the three keys describing a time series; in rare cases both. Use "none" for the ones that don't apply. |  |
+| 10 | temporal | Object. Time period covered in the data. Temporal information should either contain a "referenceDate" or the keys describing a time series; in rare cases both. Use `null` for the ones that don't apply. |  |
 | 10.1 | referenceDate | Base year, month or day. Point in time for which the data is meant to be accurate. A census will generally have a reference year. A satellite image will have a reference date. Date Format is ISO 8601. |  2016-01-01 |
+| 10.2 | timeseries | Object ||
 | 10.2 | start | The beginning point in time of a time series. |  2019-02-06T10:12:04+00:00 |
 | 10.3 | end | The end point in time of a time series. | 2019-02-07T10:12:04+00:00 |
 | 10.4 | resolution | The time span between individual points of information in a time series. | 30 s |
-| 10.5 | timestamp | Indicator whether stamps in a time series are left, right or middle. "none" if there is no time series. | left |
+| 10.5 | alignment | Indicator whether stamps in a time series are left, right or middle. `null` if there is no time series. | left |
+| 10.4 | aggregationType | Indicates whether the values are a sum, average or current. | sum |
 | 11 | sources | List of Objects. Each object has all name-value-pairs ||
 | 11.1 | title | Human readable title of the source, e.g. document title or organisation name | IPCC Fifth Assessment Report |
 | 11.2 | description | Free text description of the data set. | Scientific climate change report by the UN |
