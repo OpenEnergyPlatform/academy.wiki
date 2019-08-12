@@ -28,21 +28,25 @@ This pages describes the OEP Metadata version 1.4.0 You can have a look at an em
 | 10 | temporal | Object. Time period covered in the data. Temporal information should either contain a "referenceDate" or the keys describing a time series; in rare cases both. Use `null` for the ones that don't apply. |  |
 | 10.1 | referenceDate | Base year, month or day. Point in time for which the data is meant to be accurate. A census will generally have a reference year. A satellite image will have a reference date. Date Format is ISO 8601. |  2016-01-01 |
 | 10.2 | timeseries | Object ||
-| 10.2 | start | The beginning point in time of a time series. |  2019-02-06T10:12:04+00:00 |
-| 10.3 | end | The end point in time of a time series. | 2019-02-07T10:12:04+00:00 |
-| 10.4 | resolution | The time span between individual points of information in a time series. | 30 s |
-| 10.5 | alignment | Indicator whether stamps in a time series are left, right or middle. `null` if there is no time series. | left |
-| 10.4 | aggregationType | Indicates whether the values are a sum, average or current. | sum |
+| 10.2.1 | start | The beginning point in time of a time series. |  2019-02-06T10:12:04+00:00 |
+| 10.2.2 | end | The end point in time of a time series. | 2019-02-07T10:12:04+00:00 |
+| 10.2.3 | resolution | The time span between individual points of information in a time series. | 30 s |
+| 10.2.4 | alignment | Indicator whether stamps in a time series are left, right or middle. `null` if there is no time series. | left |
+| 10.2.5 | aggregationType | Indicates whether the values are a sum, average or current. | sum |
 | 11 | sources | List of Objects. Each object has all name-value-pairs ||
 | 11.1 | title | Human readable title of the source, e.g. document title or organisation name | IPCC Fifth Assessment Report |
 | 11.2 | description | Free text description of the data set. | Scientific climate change report by the UN |
 | 11.3 | path | URL to original source | https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_full.pdf |
-| 11.4 | license | License  of the source. Complete name and license id in brackets. Standard: SPDX License List |  Creative Commons Zero v1.0 Universal (CC0-1.0) |
-| 11.5 | copyright | Organisation, institution or individual who holds copyright of the source | Intergovernmental Panel on Climate Change 2014 |
+| 11.4 | licenses | List of Objects. Each object has all name-value-pairs. The license(s) under which the source is provided. | |
+| 11.4.1 | name | SPDX identifier | ODbL-1.0 |
+| 11.4.2 | title | Official (human readable) title | Open Data Commons Open Database License 1.0 |
+| 11.4.3 | path | A link to the license | https://opendatacommons.org/licenses/odbl/1-0/index.html |
+| 11.4.4 | instruction | short description of rights and restrictions |  You are free to share and change, but you must attribute, and share derivations under the same license. |
+| 11.4.5 | attribution | copyrightholder of the source | © Intergovernmental Panel on Climate Change 2014 |
 | 12 | licenses | The license(s) under which the described package is provided. List of Objects. Each object has all name-value-pairs  |  |
 | 12.1 | name | SPDX identifier | ODbL-1.0 |
 | 12.2 | title | Official (human readable) title | Open Data Commons Open Database License 1.0 |
-| 12.3 | path | A url-or-path string, that is a fully qualified HTTP address, or a relative POSIX path (see the url-or-path definition in Data Resource for details). |  |
+| 12.3 | path | A url-or-path string, that is a fully qualified HTTP address, or a relative POSIX path (see the url-or-path definition in Data Resource for details). | https://opendatacommons.org/licenses/odbl/1-0/index.html |
 | 12.4 | instruction | short description of rights and restrictions |  You are free to share and change, but you must attribute, and share derivations under the same license. |
 | 12.5 | attribution | copyrightholder of the produced data set | © Reiner Lemoine Institut |
 | 13 | contributors | The people or organizations who contributed to this Data Package. This has to be a list. Each object refers to one contributor. Every contributor must have a title and property. A path, email, role and organization properties are optional extras. |  |
